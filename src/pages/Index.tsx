@@ -45,7 +45,7 @@ const Index = () => {
                   <div className="flex justify-center pb-4">
                     <div className="inline-flex items-center gap-2 rounded-lg bg-success/10 px-4 py-2 text-lg font-bold text-success">
                       <IndianRupee className="h-5 w-5" />
-                      <span>Total Contributions: ₹12,345</span>
+                      <span>Total Contributions: ₹69</span>
                     </div>
                   </div>
                   <Button variant="donation" size="lg" className="w-full text-lg py-3 h-auto">
