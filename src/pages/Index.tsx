@@ -83,7 +83,7 @@ const Index = () => {
                 </div>
                 <div className="mt-8 border-t pt-6">
                   <h4 className="text-lg font-medium text-center text-foreground mb-4">
-                    Or Donate via Crypto
+                    Or via Crypto
                   </h4>
                   <div className="space-y-4">
                     <div className="space-y-2">
