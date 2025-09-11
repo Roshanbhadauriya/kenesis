@@ -22,10 +22,6 @@ const Index = () => {
                   <h3 className="text-2xl font-bold text-foreground mb-2">
                     Buy Me Kenesis
                   </h3>
-                  <p className="text-lg text-success font-medium flex items-center justify-center gap-2">
-                    <Heart className="w-5 h-5" />
-                    You can start helping with just ₹1
-                  </p>
                 </div>
 
                 <div className="mb-8">
@@ -55,7 +51,7 @@ const Index = () => {
 
                   <div className="grid grid-cols-3 gap-2 text-center">
                     <div className="p-3 bg-muted rounded-lg">
-                      <div className="text-lg font-bold text-primary">₹1+</div>
+                      <div className="text-lg font-bold text-primary">₹10+</div>
                       <div className="text-xs text-muted-foreground">Minimum</div>
                     </div>
                     <div className="p-3 bg-muted rounded-lg">
